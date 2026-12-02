@@ -1,1 +1,236 @@
-
+{
+  "schemaVersion": 1,
+  "dataVersion": 1,
+  "updatedAt": "2026-12-02",
+  "channels": [
+  {
+    "id": "catholic_surgut",
+    "name": "CatholicSurgut (Приход св. Иосифа Труженика)",
+    "city": "Сургут",
+    "country": "Россия",
+    "lang": "ru",
+    "streamsUrl": "https://www.youtube.com/@CatholicSurgut/streams",
+    "timezone": "Asia/Yekaterinburg",
+    "schedule": [
+      { "daysOfWeek": [7], "time": "10:00", "lang": "ru", "rite": "Roman" }
+    ],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "moscow_immaculate",
+    "name": "Собор Непорочного Зачатия Пресвятой Девы Марии",
+    "city": "Москва",
+    "country": "Россия",
+    "lang": "ru",
+    "streamsUrl": "https://www.youtube.com/@katolikImmaculate/streams",
+    "timezone": "Europe/Moscow",
+    "schedule": [
+      { "daysOfWeek": [1, 2, 3, 4, 5, 6], "time": "07:45", "lang": "ru", "rite": "Roman" },
+      { "daysOfWeek": [3, 6], "time": "18:00", "lang": "ru", "rite": "Roman" },
+      { "daysOfWeek": [1, 2, 4, 5], "time": "19:00", "lang": "ru", "rite": "Roman" },
+      { "daysOfWeek": [7], "time": "17:30", "lang": "ru", "rite": "Roman" },
+      { "daysOfWeek": [7], "time": "20:00", "lang": "ru", "rite": "Roman" }
+    ],
+    "verifiedAt": "2026-12-02"
+  },
+  {
+    "id": "minsk_archcathedral",
+    "name": "Архикафедральный собор Пресвятой Девы Марии",
+    "city": "Минск",
+    "country": "Беларусь",
+    "lang": "ru",
+    "streamsUrl": "https://www.youtube.com/@ArhikatedraMinsk/streams",
+    "timezone": "Europe/Minsk",
+    "schedule": [
+      { "daysOfWeek": [1, 2, 3, 4, 5, 6], "time": "07:15", "lang": "ru", "rite": "Roman" },
+      { "daysOfWeek": [1, 2, 3, 4, 5, 6], "time": "08:00", "lang": "ru", "rite": "Roman" },
+      { "daysOfWeek": [1, 2, 3, 4, 5, 6, 7], "time": "18:30", "lang": "ru", "rite": "Roman" },
+      { "daysOfWeek": [7], "time": "08:15", "lang": "ru", "rite": "Roman" },
+      { "daysOfWeek": [7], "time": "10:00", "lang": "ru", "rite": "Roman" },
+      { "daysOfWeek": [7], "time": "11:30", "lang": "ru", "rite": "Roman" },
+      { "daysOfWeek": [7], "time": "13:00", "lang": "ru", "rite": "Roman" }
+    ],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "kazakhstan_catholickz",
+    "name": "Католики Казахстана (@catholickz)",
+    "city": "Астана / Караганда",
+    "country": "Казахстан",
+    "lang": "ru",
+    "streamsUrl": "https://www.youtube.com/@catholickz/streams",
+    "timezone": "Asia/Almaty",
+    "schedule": [],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "daily_tv_mass",
+    "name": "Daily TV Mass (NCBC)",
+    "city": "Toronto",
+    "country": "Canada",
+    "lang": "en",
+    "streamsUrl": "https://www.youtube.com/@DailyTVMass/streams",
+    "timezone": "America/Toronto",
+    "schedule": [
+      { "daysOfWeek": [1, 2, 3, 4, 5], "time": "08:00", "lang": "en", "rite": "Roman" },
+      { "daysOfWeek": [1, 2, 3, 4, 5], "time": "12:00", "lang": "en", "rite": "Roman" },
+      { "daysOfWeek": [6, 7], "time": "08:00", "lang": "en", "rite": "Roman" }
+    ],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "st_patricks_nyc",
+    "name": "St. Patrick's Cathedral",
+    "city": "New York",
+    "country": "USA",
+    "lang": "en",
+    "streamsUrl": "https://www.youtube.com/@SaintPatricksCathedralNYC/streams",
+    "timezone": "America/New_York",
+    "schedule": [
+      { "daysOfWeek": [1, 2, 3, 4, 5], "time": "07:00", "lang": "en", "rite": "Roman" },
+      { "daysOfWeek": [7], "time": "10:15", "lang": "en", "rite": "Roman" }
+    ],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "vatican_news_en",
+    "name": "Vatican News (English)",
+    "city": "Vatican City",
+    "country": "Vatican",
+    "lang": "en",
+    "streamsUrl": "https://www.youtube.com/@VaticanNewsEN/streams",
+    "timezone": "Europe/Rome",
+    "schedule": [],
+    "verifiedAt": "2026-12-01",
+    "isPapalLiturgies": true
+  },
+  {
+    "id": "basilica_guadalupe",
+    "name": "Basílica de Guadalupe",
+    "city": "Ciudad de México",
+    "country": "México",
+    "lang": "es",
+    "streamsUrl": "https://www.youtube.com/@BasilicadeGuadalupe/streams",
+    "timezone": "America/Mexico_City",
+    "schedule": [
+      { "daysOfWeek": [1, 2, 3, 4, 5, 6, 7], "time": "09:00", "lang": "es", "rite": "Roman" },
+      { "daysOfWeek": [7], "time": "12:00", "lang": "es", "rite": "Roman" }
+    ],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "ewtn_espanol",
+    "name": "EWTN Español",
+    "city": "Irondale",
+    "country": "USA",
+    "lang": "es",
+    "streamsUrl": "https://www.youtube.com/@EWTNespanol/streams",
+    "timezone": "America/New_York",
+    "schedule": [],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "televid_colombia",
+    "name": "Tele VID",
+    "city": "Medellín",
+    "country": "Colombia",
+    "lang": "es",
+    "streamsUrl": "https://www.youtube.com/@TeleVID/streams",
+    "timezone": "America/Bogota",
+    "schedule": [
+      { "daysOfWeek": [1, 2, 3, 4, 5, 6, 7], "time": "07:00", "lang": "es", "rite": "Roman" }
+    ],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "archimadrid_almudena",
+    "name": "Archidiócesis de Madrid (Catedral de la Almudena)",
+    "city": "Madrid",
+    "country": "España",
+    "lang": "es",
+    "streamsUrl": "https://www.youtube.com/@archimadrid/streams",
+    "timezone": "Europe/Madrid",
+    "schedule": [
+      { "daysOfWeek": [1, 2, 3, 4, 5, 6, 7], "time": "12:00", "lang": "es", "rite": "Roman" },
+      { "daysOfWeek": [1, 2, 3, 4, 5, 6, 7], "time": "19:00", "lang": "es", "rite": "Roman" }
+    ],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "vatican_news_es",
+    "name": "Vatican News (Español)",
+    "city": "Vatican City",
+    "country": "Vatican",
+    "lang": "es",
+    "streamsUrl": "https://www.youtube.com/@VaticanNewsES/streams",
+    "timezone": "Europe/Rome",
+    "schedule": [],
+    "verifiedAt": "2026-12-01",
+    "isPapalLiturgies": true
+  },
+  {
+    "id": "jasna_gora",
+    "name": "Jasna Góra (Klasztor Ojców Paulinów)",
+    "city": "Częstochowa",
+    "country": "Polska",
+    "lang": "pl",
+    "streamsUrl": "https://www.youtube.com/@jasnagoraklasztorojcowpaul7943/streams",
+    "timezone": "Europe/Warsaw",
+    "schedule": [
+      { "daysOfWeek": [1, 2, 3, 4, 5, 6], "time": "06:00", "lang": "pl", "rite": "Roman" },
+      { "daysOfWeek": [1, 2, 3, 4, 5, 6], "time": "07:00", "lang": "pl", "rite": "Roman" },
+      { "daysOfWeek": [1, 2, 3, 4, 5, 6], "time": "08:00", "lang": "pl", "rite": "Roman (Latin)" },
+      { "daysOfWeek": [1, 2, 3, 4, 5, 6, 7], "time": "11:00", "lang": "pl", "rite": "Roman" },
+      { "daysOfWeek": [1, 2, 3, 4, 5, 6, 7], "time": "18:30", "lang": "pl", "rite": "Roman" },
+      { "daysOfWeek": [7], "time": "09:30", "lang": "pl", "rite": "Roman" }
+    ],
+    "verifiedAt": "2026-12-02"
+  },
+  {
+    "id": "lagiewniki_krakow",
+    "name": "Sanktuarium Bożego Miłosierdzia (Łagiewniki)",
+    "city": "Kraków",
+    "country": "Polska",
+    "lang": "pl",
+    "streamsUrl": "https://www.youtube.com/@SBMLagiewniki/streams",
+    "timezone": "Europe/Warsaw",
+    "schedule": [
+      { "daysOfWeek": [1, 2, 3, 4, 5, 6, 7], "time": "09:00", "lang": "pl", "rite": "Roman" },
+      { "daysOfWeek": [1, 2, 3, 4, 5, 6, 7], "time": "10:30", "lang": "pl", "rite": "Roman" },
+      { "daysOfWeek": [1, 2, 3, 4, 5, 6, 7], "time": "12:00", "lang": "pl", "rite": "Roman" },
+      { "daysOfWeek": [1, 2, 3, 4, 5, 6, 7], "time": "15:20", "lang": "pl", "rite": "Roman" },
+      { "daysOfWeek": [1, 2, 3, 4, 5, 6, 7], "time": "18:00", "lang": "pl", "rite": "Roman" }
+    ],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "lichen_sanktuarium",
+    "name": "Sanktuarium Matki Bożej Licheńskiej",
+    "city": "Licheń Stary",
+    "country": "Polska",
+    "lang": "pl",
+    "streamsUrl": "https://www.youtube.com/@sanktuariummatkibozejliche975/streams",
+    "timezone": "Europe/Warsaw",
+    "schedule": [
+      { "daysOfWeek": [1, 2, 3, 4, 5, 6, 7], "time": "07:30", "lang": "pl", "rite": "Roman" },
+      { "daysOfWeek": [1, 2, 3, 4, 5, 6, 7], "time": "12:00", "lang": "pl", "rite": "Roman" },
+      { "daysOfWeek": [7], "time": "10:00", "lang": "pl", "rite": "Roman" },
+      { "daysOfWeek": [7], "time": "16:00", "lang": "pl", "rite": "Roman" },
+      { "daysOfWeek": [7], "time": "18:00", "lang": "pl", "rite": "Roman" },
+      { "daysOfWeek": [1, 2, 3, 4, 5, 6], "time": "19:00", "lang": "pl", "rite": "Roman" }
+    ],
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "id": "swiatynia_opatrznosci",
+    "name": "Świątynia Opatrzności Bożej",
+    "city": "Warszawa",
+    "country": "Polska",
+    "lang": "pl",
+    "streamsUrl": "https://www.youtube.com/@centrumopatrznoscibozej-wo9209/streams",
+    "timezone": "Europe/Warsaw",
+    "schedule": [],
+    "verifiedAt": "2026-12-01"
+  }
+]
+}
